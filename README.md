@@ -279,6 +279,7 @@ Below is a curated, subjective selection of NFTs chosen based on factors such as
 | Benqi (Liquid Staking)                        | [https://benqi.fi/](https://benqi.fi/)                       | [https://x.com/BenqiFinance](https://x.com/BenqiFinance)       |
 | Chainlink (Oracle)                            | [https://chain.link/](https://chain.link/)                   | [https://x.com/chainlink](https://x.com/chainlink)             |
 | Chainlink CCIP (cross-chain/interoperability) | [https://docs.chain.link/ccip](https://docs.chain.link/ccip) | [https://x.com/chainlink](https://x.com/chainlink)             |
+| DexPaprika (Data API)                         | [https://dexpaprika.com/](https://dexpaprika.com/)           |                                                                |
 | Forward Protocol (L1s, Validators)            | [https://forwardprotocol.io/](https://forwardprotocol.io/)   | [https://x.com/ForwardProtocol](https://x.com/ForwardProtocol) |
 | Gogopool (L1s, Validators, Liquid Staking)    | [https://www.gogopool.com/](https://www.gogopool.com/)       | [https://x.com/GoGoPool\_](https://x.com/GoGoPool_)            |
 | Kurtosis (Dev Tools)                          | [https://kurtosis.com/](https://kurtosis.com/)               | [https://x.com/KurtosisTech](https://x.com/KurtosisTech)       |
